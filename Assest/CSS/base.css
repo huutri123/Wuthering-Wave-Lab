@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+
+    font-family: "Ubuntu", Tahoma, Geneva, Verdana, sans-serif;
+    z-index: 0;
+}
+
+.container {
+    width: 75%;
+    margin: 0 auto;
+}
+
+.transition {
+    transition: ease-in-out 0.15s;
+}
+
+span {
+    font-size: 24px;
+    user-select: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    /* transition: ease-in-out 0.15s; */
+}
+
+/* p { */
+    /* font-size: 14px; */
+    /* transition: ease-in-out 0.15s; */
+/* } */
+
+
+
+/* Color */
+
+.light {
+    transition: ease-in-out 0.3s;
+    background-color: var(--light-gray);
+    color: var(--black);
+    /* All */
+    --span-color: var(--black);
+    --border-color: var(--gray);
+
+    /* Header color */
+    --header-bg: var(--dark-blue);
+
+    /* Acoount color */
+    --account-bg: var(--light-gray);
+    /* --account-bg: alpha(var(--light-gray), 0.5); */
+}
+
+.dark {
+    transition: ease-in-out 0.3s;
+    background-color: var(--black);
+    color: var(--light-gray);
+    --account-bg: var(--gray);
+    --span-color: var(--light-gray);
+    --border-color: var(--light-gray);
+    --header-bg: var(--dark-blue);
+}
+
+
+
+* {
+    --black: #0b0c10;
+    --gray: #1f2833;
+    --light-gray: #c5c6c7;
+    --light-blue: #66fcf1;
+    --dark-blue: #45a29e;
+
+    --background-hover: #1e293b80;
+}

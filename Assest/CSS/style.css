@@ -1,0 +1,242 @@
+body {
+    position: relative;
+    /* min-height: 100vh; */
+    --opacity: 0.5;
+}
+
+/* FIXME Sửa trường hợp không có hình ảnh thì background-color của account thì mặc định là màu cũ (opacity != 0) */
+/* FIXME Sửa phần icon user, có thể sẻ có ảnh đại diện. */
+
+/* body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../Image/Background.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    opacity: var(--opacity);
+    z-index: -1;
+    transition: ease-in-out 0.3s;
+} */
+
+
+header {
+    margin: 0 0 !important;
+    width: 100%;
+    height: 4rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    /* background-color: var(--header-bg); */
+    background-color: var(--black);
+}
+
+header .content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+header .title {
+    cursor: pointer;
+}
+
+header .choose a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0 15px;
+    /* border-radius: 5px; */
+    /* transition: ease-in-out 0.15s; */
+}
+
+header .choose a:hover {
+    /* color: var(--dark-blue); */
+    background-color: var(--background-hover);
+    cursor: pointer;
+    transition: ease-in-out 0.15s;
+}
+
+header .choose span {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 4rem;
+}
+
+header .other {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+header .other .fa-user {
+    position: relative;
+    padding: 10px 8px;
+    border-radius: 10px;
+}
+
+header .other .fa-user:hover {
+    color: var(--gray);
+    background-color: var(--light-gray);
+    cursor: pointer;
+    transition: ease-in-out 0.15s;
+    
+}
+
+.open{
+    display: block;
+}
+header nav {
+    position: absolute;
+    top: 100%;
+    width: 9rem;
+    background-color: var(--gray);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 10px 0;
+    display: none;
+    color: var(--span-color);
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li {
+    padding: 10px 30px;
+    border-radius: 15px;
+}
+
+header nav li:hover{
+    /* color: var(--dark-blue); */
+    background-color: var(--dark-blue);
+    cursor: pointer;
+    transition: ease-in-out 0.15s;
+}
+
+header nav span {
+    font-size: 14px;
+    transition: ease-in-out 0.15s;
+}
+
+.fill {
+    position: fixed;
+    height: 100vh;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: white;
+    opacity: 0.06;
+    z-index: -1;
+}
+
+
+#top-site {
+    margin-top: calc(4rem + 2rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+#account {
+    display: flex;
+    align-items: center;
+    /* border: 1px solid var(--light-gray); */
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 5px 10px;
+    background-color: var(--account-bg);
+    color: var(--span-color);
+    transition: ease-in-out 0.15s;
+}
+
+#account:hover {
+    /* background-color: var(--light-gray); */
+    color: var(--dark-blue);
+    cursor: pointer;
+    transition: ease-in-out 0.15s;
+}
+
+#account .account-info {
+    padding-left: 20px;
+}
+
+#account .fa-arrow-right-arrow-left {
+    font-size: 16px;
+    padding-left: 15px;
+}
+
+
+#date-time {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -1%;
+    /* border: 1px solid var(--border-color); */
+    /* padding: 5px 10px; */
+    /* border-radius: 5px; */
+    /* background-color: var(--account-bg); */
+    /* color: var(--span-color); */
+    /* transition: ease-in-out 0.15s; */
+}
+
+#date-time:hover {
+    cursor: default;
+}
+
+#date-time .fa-regular {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+#date-time div {
+    text-align: center;
+    /* user-select: none; */
+}
+
+#notification {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#notification span {
+    font-size: 24px;
+    color: var(--span-color);
+    transition: ease-in-out 0.15s;
+    /* padding: 10px 8px; */
+    /* border-radius: 9999px; */
+}
+
+
+#notification span:hover {
+    color: var(--dark-blue);
+    cursor: pointer;
+    transition: ease-in-out 0.15s;
+    /* background-color: var(--light-gray); */
+}
+
+#bottom-site {
+    position: fixed;
+    width: 75%;
+    bottom: 0;
+    margin: auto 0;
+    display: flex;
+    justify-content: space-between;
+    transition: ease-in-out 0.15s;
+}
+
+#bottom-site .fa-pencil {
+    position: absolute;
+    display: inline-block;
+    margin-left: auto;
+    transition: ease-in-out 0.15s;
+}
