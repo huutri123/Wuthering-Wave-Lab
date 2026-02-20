@@ -1,3 +1,17 @@
+/*
+          NOTE
+Add
+
+==========
+Edit
+20/02/2026 -> line 75
+
+=========
+Remove/Delete
+
+*/
+
+
 // ANCHOR Set width of title and other to account width
 const title = document.querySelector('.js-title');
 const other = document.querySelector('.js-other');
@@ -57,3 +71,26 @@ themeToggle.addEventListener('click', function() {
 
     document.body.style.setProperty('--opacity', darkMode ? "0.5" : "1");
 });
+
+// Add || 20/02/2026 || Add event listener click for user to turn on/off subnavUser
+// ANCHOR Show subnav User
+const user = document.querySelector('.fa-user');
+const subnavUser = document.querySelector('.js-subnav-user');
+
+user.addEventListener('click', function (e) {
+    subnavUser.classList.toggle('open');
+});
+
+document.addEventListener('click', function (e) {
+    if (!user.contains(e.target) && !subnavUser.contains(e.target)) {
+        subnavUser.classList.remove('open');
+    }
+});
+
+
+
+
+
+
+
+

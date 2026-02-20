@@ -1,3 +1,16 @@
+/*
+          NOTE
+Add
+
+==========
+Edit
+20/02/2026 -> line 60
+
+=========
+Remove/Delete
+
+*/
+
 * {
     margin: 0;
     padding: 0;
@@ -37,7 +50,7 @@ a {
 /* Color */
 
 .light {
-    transition: ease-in-out 0.3s;
+    transition: ease-in-out 0.15s;
     background-color: var(--light-gray);
     color: var(--black);
     /* All */
@@ -45,21 +58,29 @@ a {
     --border-color: var(--gray);
 
     /* Header color */
-    --header-bg: var(--dark-blue);
+    --header-bg: var(--light-gray);
 
     /* Acoount color */
     --account-bg: var(--light-gray);
     /* --account-bg: alpha(var(--light-gray), 0.5); */
 }
 
+/* Edit || 20/02/2026 || Add command */
 .dark {
-    transition: ease-in-out 0.3s;
+    /* Set UI */
+    transition: ease-in-out 0.15s;
     background-color: var(--black);
     color: var(--light-gray);
-    --account-bg: var(--gray);
+    
+    /* All */
     --span-color: var(--light-gray);
     --border-color: var(--light-gray);
+    
+    /* Header */
     --header-bg: var(--dark-blue);
+    
+    /* Account */
+    --account-bg: var(--gray);
 }
 
 
