@@ -1,3 +1,16 @@
+/*
+          NOTE
+Add
+
+==========
+Edit
+20/02/2026 -> line 60
+
+=========
+Remove/Delete
+
+*/
+
 body {
     position: relative;
     /* min-height: 100vh; */
@@ -88,8 +101,10 @@ header .other .fa-user:hover {
     
 }
 
+/* Edit || 20/02/2026 - 20:27 || Change turn on/off by diplay to opacity */
 .open{
-    display: block;
+    opacity: 1;
+    transition: ease-in-out 0.15s;
 }
 header nav {
     position: absolute;
@@ -99,8 +114,10 @@ header nav {
     border: 1px solid var(--border-color);
     border-radius: 5px;
     padding: 10px 0;
-    display: none;
+    /*display: none;*/
     color: var(--span-color);
+    opacity: 0;
+    transition: ease-in-out .15s;
 }
 
 header nav ul {
