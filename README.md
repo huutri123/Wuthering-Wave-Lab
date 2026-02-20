@@ -9,7 +9,7 @@
   + `git status` (to check for changes to files and verify which files have been added)
   + `git add <name file>` or <`.` for add all file>
   + `git commit -m "<syntax>"` (_<syntax>_: `<date-time> || <number of editable files> || Add: <name files>; Edit: <name files>; Remove: <name files>` )
-  + Example: `git commit -m "12/12/2012 || 4 file || Add: index.html, main.js; Edit: style.css; Remove: base.css"`
+  + Example: `git commit -m "12/12/2012 - 12:00 || 4 file || Add: index.html, main.js; Edit: style.css; Remove: base.css"`
   + `git push origin main`
   + if prompted to enter a **username** and **password**:
     * **username**: enter your username
@@ -27,3 +27,4 @@
       - **Step 6**: Click **Generate token**
       - **Step 7**: Copy token and save it (cannot review later)
         + You can save token in notepad or save in git by `git config --global credential.helper store` (Then push once, enter the token, and you don't need to enter it again the next time) or save directly to the URL (be careful) `git remote set-url origin https://TOKEN@github.com/huutri123/Whitepaper-Wave-lab.git`
+
